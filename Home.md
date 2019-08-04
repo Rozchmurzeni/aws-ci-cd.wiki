@@ -1,8 +1,2 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+# Pre requirements
+To use all examples in repository you have to properly configure your environment.
