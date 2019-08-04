@@ -22,7 +22,7 @@ You will need _.NET Core SDK_ to build backend application.
 ## AWS Lambda .NET
 You will need _AWS Lambda .NET_ tool to deploy your .NET Core binaries to the AWS.
 
-1. After installing [.NET Core SDK](#.NET-Core-SDK), run command: `dotnet tool install -g Amazon.Lambda.Tools`
+1. After installing [.NET Core SDK](#NET-Core-SDK), run command: `dotnet tool install -g Amazon.Lambda.Tools`
 2. Make sure if _AWS Lambda .NET_ tool was installed correctly by running command: `dotnet-lambda`
 
 ## Node.js
