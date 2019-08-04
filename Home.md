@@ -2,9 +2,9 @@
 To use all examples in repository you have to properly configure your environment.
 
 1. [AWS Command Line Interface](#AWS-Command-Line-Interface)
-2. [.NET Core SDK](#.NET-Core-SDK)
-3. [AWS Lambda .NET](#AWS-Lambda-.NET)
-4. [Node.js](#Node.js)
+2. [.NET Core SDK](#NET-Core-SDK)
+3. [AWS Lambda .NET](#AWS-Lambda-NET)
+4. [Node.js](#Nodejs)
 
 ## AWS Command Line Interface
 You will need AWS CLI in your local machine to perform actions (e.g. create new resources, deploy your code) to your AWS account.
