@@ -1,5 +1,5 @@
 # Pre requirements
-To use all examples in repository you have to properly configure your environment.
+To use all examples in the repository you have to properly configure your environment.
 
 1. [AWS Command Line Interface](#AWS-Command-Line-Interface)
 2. [.NET Core SDK](#NET-Core-SDK)
